@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Vin Celluler</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <aside class="sidebar">
+        <a class="brand" href="/">
+          <span class="brand-mark">VCL</span>
+          <span>
+            <strong>Vin Celluler</strong>
+            <small>Admin Console</small>
+          </span>
+        </a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <button class="side-link active" data-admin-tab="symptoms">Gejala</button>
+          <button class="side-link" data-admin-tab="damages">Kerusakan</button>
+          <button class="side-link" data-admin-tab="rules">Rule Pakar</button>
+          <button class="side-link" data-admin-tab="cases">Dataset KNN</button>
+          <button class="side-link" data-admin-tab="histories">Riwayat</button>
+        </nav>
+        <a class="btn btn-outline full" href="/">Kembali ke Diagnosa</a>
+      </aside>
+
+      <main class="admin-main">
+        <section id="loginPanel" class="auth-card">
+          <span class="badge">Dashboard teknisi</span>
+          <h1>Login admin</h1>
+          <p>Kelola gejala, jenis kerusakan, aturan sistem pakar, dataset KNN, dan riwayat diagnosa.</p>
+          <form id="loginForm" class="form-grid">
+            <label class="field">
+              <span>Email</span>
+              <input id="email" type="email" value="admin@example.com" required />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input id="password" type="password" value="admin123" required />
+            </label>
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+          <p id="loginMessage" class="message" role="status"></p>
+        </section>
+
+        <section id="dashboardPanel" class="hidden">
+          <div class="admin-topbar">
+            <div>
+              <span class="eyebrow">Knowledge Base</span>
+              <h1>Dashboard Admin</h1>
+            </div>
+            <button id="logoutBtn" class="btn btn-outline" type="button">Logout</button>
+          </div>
+
+          <div id="stats" class="stats"></div>
+          <div id="adminContent" class="admin-content"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/admin.js"></script>
+  </body>
+</html>

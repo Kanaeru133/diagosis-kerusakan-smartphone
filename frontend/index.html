@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Diagnosa Kerusakan Smartphone Gaming</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="/">
+          <span class="brand-mark">VCL</span>
+          <span>
+            <strong>Vin Celluler</strong>
+            <small>KNN + Sistem Pakar</small>
+          </span>
+        </a>
+        <nav class="nav-actions" aria-label="Navigasi utama">
+          <a class="btn btn-ghost" href="#diagnosa">Diagnosa</a>
+          <a class="btn btn-outline" href="/admin.html">Admin</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="badge">Sistem cerdas diagnosa Smartphone Gaming</span>
+            <h1>Diagnosa kerusakan perangkat dengan pendekatan data dan rule teknisi.</h1>
+            <p>
+              Pilih gejala yang muncul
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#diagnosa">Mulai Diagnosa</a>
+              <a class="btn btn-ghost" href="/admin.html">Masuk Admin</a>
+            </div>
+          </div>
+
+          <div class="tech-panel" aria-label="Ringkasan metode sistem">
+            <div class="signal-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="tech-row">
+              <span class="chip">KNN</span>
+              <strong>Nearest Case Matching</strong>
+              <small>Hamming Distance, K = 3</small>
+            </div>
+            <div class="tech-row">
+              <span class="chip chip-blue">Expert Rule</span>
+              <strong>Gejala kerusakan</strong>
+              <small>Skor cocok / total gejala</small>
+            </div>
+            <div class="score-card">
+              <span>Final score</span>
+              <strong>0.6 pakar + 0.4 KNN</strong>
+            </div>
+          </div>
+        </section>
+
+        <section id="diagnosa" class="workspace">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Form Diagnosa</span>
+              <h2>Pilih gejala yang dialami</h2>
+            </div>
+            <label class="field compact-field">
+              <span>Nama pengguna</span>
+              <input id="userName" type="text" placeholder="Opsional" />
+            </label>
+          </div>
+
+          <div id="symptomList" class="symptom-grid"></div>
+
+          <div class="toolbar">
+            <button id="diagnoseBtn" class="btn btn-primary" type="button">Proses Diagnosa</button>
+            <button id="resetBtn" class="btn btn-outline" type="button">Reset</button>
+            <p id="diagnosisMessage" class="message" role="status"></p>
+          </div>
+
+          <article id="resultPanel" class="result-panel hidden"></article>
+        </section>
+      </main>
+    </div>
+
+    <template id="symptomTemplate">
+      <label class="symptom-card">
+        <input type="checkbox" />
+        <span class="symptom-title"></span>
+        <small></small>
+      </label>
+    </template>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
